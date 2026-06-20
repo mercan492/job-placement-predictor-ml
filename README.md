@@ -29,6 +29,22 @@ Geliştirilen model, daha önce hiç görmediği %20'lik test verisi üzerinde *
 
 ## 🛡️ Mühendislik Notu: Data Leakage (Veri Sızıntısı) Önlemi
 Adayların işe alınıp alınmayacağını belirleyen mantıksal kural, ham değişkenlerin ağırlıklı toplam puanına dayanmaktadır. Modeli eğitirken bu `Toplam Puan` sütunu girdilerin (X) arasından bilerek silinmiştir. Eğer bu sütun içeride bırakılsaydı, model hedefi doğrudan kopyalayacak ve gerçek hayatta çalışmayacaktı. Bu kritik hamleyle veri biliminde sıkça yapılan **Data Leakage** hatasının önüne geçilmiştir.
+
+## 💻 Nasıl Çalıştırılır?
+
+Bu projeyi yerel bilgisayarınızda çalıştırmak için şu adımları takip edebilirsiniz:
+
+1. Bu depoyu bilgisayarınıza indirin (Clone veya ZIP olarak).
+2. Terminal veya komut satırını açarak proje klasörüne gidin.
+3. Jupyter Notebook uygulamasını başlatın: `jupyter notebook`
+4. Kod hücrelerini sırayla çalıştırın.
+
+## ✉️ İletişim
+
+Proje hakkında sorularınız veya iş birliği önerileriniz için benimle iletişime geçebilirsiniz:
+
+- **LinkedIn:** [www.linkedin.com/in/mercan-köseoğlu-45b93a374]
+- **E-posta:** [mercankoseoglu.tech@gmail.com]
 <img width="956" height="697" alt="# job-placement-predictor-ml 1" src="https://github.com/user-attachments/assets/dd12f266-df43-46f5-8c25-00aafc155f65" />
 
 
